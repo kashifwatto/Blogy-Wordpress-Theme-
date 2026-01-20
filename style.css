@@ -1,0 +1,72 @@
+/**
+ * Theme Name:        Custom Theme 
+ * Description:       Custom theme description...
+ * Version:           1.0.0
+ * Author:            Kashif Watto
+ * Author URI:        https://kashifwatto.com
+ * Tags:              block-patterns, full-site-editing
+ * Text Domain:       fabled-sunset
+ * Domain Path:       /assets/lang
+ * Tested up to:      6.4
+ * Requires at least: 6.2
+ * Requires PHP:      7.4
+ * License:           GNU General Public License v2.0 or later
+ * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+ */
+
+/*--------------------------------------------------------------
+# Page Hero
+--------------------------------------------------------------*/
+.page-hero {
+    background-color: var(--surface-color);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding: 80px 0;
+    margin-bottom: 60px;
+}
+
+.page-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(var(--default-color-rgb), 0.05);
+    /* very light overlay */
+}
+
+.page-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.page-hero h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 0;
+    color: var(--heading-color);
+}
+
+@media (max-width: 768px) {
+    .page-hero h2 {
+        font-size: 2rem;
+    }
+}
+
+/*--------------------------------------------------------------
+# Page Content
+--------------------------------------------------------------*/
+.page-content .entry-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--default-color);
+}
+
+.page-content .entry-content p {
+    margin-bottom: 1.5rem;
+}
+
+.page-content .page-thumbnail img {
+    max-height: 500px;
+    object-fit: cover;
+    width: 100%;
+}
